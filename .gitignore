@@ -1,0 +1,19 @@
+#Dependency directories
+node_modules/
+
+# Git files
+.git
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+
+# Optional editor directories
+.idea
+.vscode/
+
+# macOS specific files
+.DS_Store
